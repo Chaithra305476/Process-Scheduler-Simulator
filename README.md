@@ -4,11 +4,17 @@ Built a Process Scheduler Simulator in C that demonstrates core Operating System
 
 Sample output:
 Enter number of processes: 3
+
 Enter Burst Time for Process 1: 5
+
 Enter Priority for Process 1: 2
+
 Enter Burst Time for Process 2: 3
+
 Enter Priority for Process 2: 1
+
 Enter Burst Time for Process 3: 8
+
 Enter Priority for Process 3: 3
 
 ===== CPU Scheduling Menu =====
